@@ -3,7 +3,6 @@
 Connect to the ALREADY-deployed contract and verify the transfer of
 record 1, without re-deploying or re-adding records.
 
-
 """
 
 import os
